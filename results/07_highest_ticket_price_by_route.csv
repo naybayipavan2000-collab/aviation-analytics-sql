@@ -1,0 +1,12 @@
+FlightID,OriginAirport,DestinationAirport,Price,TicketID
+107,Chhatrapati Shivaji Maharaj International Airport,Dubai International Airport,9900,317
+102,Chhatrapati Shivaji Maharaj International Airport,John F. Kennedy International Airport,9900,352
+103,Dubai International Airport,Chhatrapati Shivaji Maharaj International Airport,10400,323
+103,Dubai International Airport,Chhatrapati Shivaji Maharaj International Airport,10400,353
+108,Dubai International Airport,Indira Gandhi International Airport,8900,308
+110,Heathrow Airport,Dubai International Airport,9600,310
+104,Heathrow Airport,Indira Gandhi International Airport,9200,304
+106,Indira Gandhi International Airport,Chhatrapati Shivaji Maharaj International Airport,9700,346
+101,Indira Gandhi International Airport,Heathrow Airport,9200,321
+105,John F. Kennedy International Airport,Dubai International Airport,7900,345
+109,John F. Kennedy International Airport,Heathrow Airport,8300,349

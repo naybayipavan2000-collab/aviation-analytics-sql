@@ -1,0 +1,6 @@
+PassengerID,PassengerName,FrequentFlyerStatus,TotalSpent
+201,Passenger 201,Gold,17600
+208,Passenger 208,Gold,17600
+204,Passenger 204,None,20700
+203,Passenger 203,Platinum,24700
+202,Passenger 202,Silver,26900
