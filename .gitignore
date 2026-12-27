@@ -1,0 +1,10 @@
+# Local database dumps and secrets
+.env
+*.pem
+*.key
+*.err
+*.log
+*.dump
+*.bak
+.DS_Store
+Thumbs.db
